@@ -1,9 +1,9 @@
 [
-{"tipo":"DISTRUBUCCION ARMAMENTO","disponible":"98","permanente":"265","prestamo":"97"},
+{"tipo":"DISTRUBUCCION ARMAMENTO","disponible":"92","permanente":"266","prestamo":"102"},
 {"elemento":"FUNDA JERICHO","asignado":"53","disponible":"57"},
 {"elemento":"MANTAS","asignado":"2","disponible":"5"},
 {"elemento":"ESPOSAS","asignado":"19","disponible":"6"},
-{"elemento":"CHALECOS","asignado":"323","disponible":"116"},
+{"elemento":"CHALECOS","asignado":"322","disponible":"117"},
 {"elemento":"ARMADURAS","asignado":"0","disponible":"30"},
 {"elemento":"CASCOS","asignado":"0","disponible":"69"}
 ]
